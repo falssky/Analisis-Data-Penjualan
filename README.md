@@ -5,6 +5,10 @@ Proyek ini bertujuan menganalisis data transaksi penjualan bakery untuk menemuka
 
 Analisis dilakukan menggunakan Google Sheets dengan memanfaatkan Pivot Table, formula, dan visualisasi data.
 
+## Dashboard
+
+![Dashboard Analisis Penjualan](dashboard.png)
+
 ## 2. Tujuan Proyek
 - Mengidentifikasi tren penjualan harian.
 - Menemukan lima produk dengan jumlah penjualan tertinggi.
