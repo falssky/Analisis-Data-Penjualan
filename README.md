@@ -7,7 +7,7 @@ Analisis dilakukan menggunakan Google Sheets dengan memanfaatkan Pivot Table, fo
 
 ## Dashboard
 
-![Dashboard Analisis Penjualan](dashboard.png)
+![Dashboard Analisis Penjualan](dashboard.png.png)
 
 ## 2. Tujuan Proyek
 - Mengidentifikasi tren penjualan harian.
